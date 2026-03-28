@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>tutorial | Hrishikesh Terdalkar</title>
+    <link>/tag/tutorial/</link>
+      <atom:link href="/tag/tutorial/index.xml" rel="self" type="application/rss+xml" />
+    <description>tutorial</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Sun, 30 Nov 2025 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>/media/icon_hube9c3e5f7a27217c9c8565129307f591_12218_512x512_fill_lanczos_center_3.png</url>
+      <title>tutorial</title>
+      <link>/tag/tutorial/</link>
+    </image>
+    
+    <item>
+      <title>Python as a Scripting Language and Python Integration with Other Technologies</title>
+      <link>/talk/python-as-a-scripting-language-and-python-integration-with-other-technologies/</link>
+      <pubDate>Sun, 30 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>/talk/python-as-a-scripting-language-and-python-integration-with-other-technologies/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Agentic Graph Mining with Ollama and Neo4j</title>
+      <link>/talk/agentic-graph-mining-with-ollama-and-neo4j/</link>
+      <pubDate>Sat, 15 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>/talk/agentic-graph-mining-with-ollama-and-neo4j/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Hands-on with Language Models</title>
+      <link>/talk/hands-on-with-language-models/</link>
+      <pubDate>Thu, 08 May 2025 00:00:00 +0000</pubDate>
+      <guid>/talk/hands-on-with-language-models/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

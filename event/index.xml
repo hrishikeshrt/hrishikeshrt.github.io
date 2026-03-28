@@ -1,16 +1,112 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Recent &amp; Upcoming Talks | Hrishikesh Terdalkar</title>
+    <title>Invited Talks | Hrishikesh Terdalkar</title>
     <link>/event/</link>
       <atom:link href="/event/index.xml" rel="self" type="application/rss+xml" />
-    <description>Recent &amp; Upcoming Talks</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language>
+    <description>Invited Talks</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Wed, 11 Mar 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>/media/icon_hube9c3e5f7a27217c9c8565129307f591_12218_512x512_fill_lanczos_center_3.png</url>
-      <title>Recent &amp; Upcoming Talks</title>
+      <title>Invited Talks</title>
       <link>/event/</link>
     </image>
+    
+    <item>
+      <title>Probing Cross-Lingual Generalization in Classical and Indian Languages</title>
+      <link>/talk/probing-cross-lingual-generalization-in-classical-and-indian-languages/</link>
+      <pubDate>Wed, 11 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/probing-cross-lingual-generalization-in-classical-and-indian-languages/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Hallucinations in Large Language Models for Indian Languages: Analysis and Evaluation</title>
+      <link>/talk/hallucinations-in-large-language-models-for-indian-languages-analysis-and-evaluation/</link>
+      <pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/hallucinations-in-large-language-models-for-indian-languages-analysis-and-evaluation/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Large Language Models through the Lens of Computational Linguistics and Structured Knowledge</title>
+      <link>/talk/large-language-models-through-the-lens-of-computational-linguistics-and-structured-knowledge/</link>
+      <pubDate>Thu, 05 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/large-language-models-through-the-lens-of-computational-linguistics-and-structured-knowledge/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Indian Language Processing: Challenges and Opportunities</title>
+      <link>/talk/indian-language-processing-challenges-and-opportunities/</link>
+      <pubDate>Mon, 02 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/indian-language-processing-challenges-and-opportunities/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Indian Language Processing: Challenges and Opportunities</title>
+      <link>/talk/indian-language-processing-challenges-and-opportunities/</link>
+      <pubDate>Thu, 29 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/indian-language-processing-challenges-and-opportunities/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Python as a Scripting Language and Python Integration with Other Technologies</title>
+      <link>/talk/python-as-a-scripting-language-and-python-integration-with-other-technologies/</link>
+      <pubDate>Sun, 30 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>/talk/python-as-a-scripting-language-and-python-integration-with-other-technologies/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Agentic Graph Mining with Ollama and Neo4j</title>
+      <link>/talk/agentic-graph-mining-with-ollama-and-neo4j/</link>
+      <pubDate>Sat, 15 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>/talk/agentic-graph-mining-with-ollama-and-neo4j/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Evaluation of LLMs for Low-Resource NLP and Knowledge Graphs</title>
+      <link>/talk/evaluation-of-llms-for-low-resource-nlp-and-knowledge-graphs/</link>
+      <pubDate>Fri, 22 Aug 2025 00:00:00 +0000</pubDate>
+      <guid>/talk/evaluation-of-llms-for-low-resource-nlp-and-knowledge-graphs/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Are LLMs Ready for Sanskrit and Knowledge Graphs?</title>
+      <link>/talk/are-llms-ready-for-sanskrit-and-knowledge-graphs/</link>
+      <pubDate>Thu, 05 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>/talk/are-llms-ready-for-sanskrit-and-knowledge-graphs/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Knowledge Graphs to Large Language Models</title>
+      <link>/talk/knowledge-graphs-to-large-language-models/</link>
+      <pubDate>Wed, 28 May 2025 00:00:00 +0000</pubDate>
+      <guid>/talk/knowledge-graphs-to-large-language-models/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Hands-on with Language Models</title>
+      <link>/talk/hands-on-with-language-models/</link>
+      <pubDate>Thu, 08 May 2025 00:00:00 +0000</pubDate>
+      <guid>/talk/hands-on-with-language-models/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Sanskrit Computational Linguistics: Tools, Annotation and Knowledge Graphs</title>
+      <link>/talk/sanskrit-computational-linguistics-tools-annotation-and-knowledge-graphs/</link>
+      <pubDate>Mon, 19 Feb 2024 00:00:00 +0000</pubDate>
+      <guid>/talk/sanskrit-computational-linguistics-tools-annotation-and-knowledge-graphs/</guid>
+      <description></description>
+    </item>
     
   </channel>
 </rss>

@@ -2,6 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>/tag/invited-talk/</loc>
+    <lastmod>2026-03-11T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/event/</loc>
+    <lastmod>2026-03-11T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/talk/probing-cross-lingual-generalization-in-classical-and-indian-languages/</loc>
+    <lastmod>2026-03-11T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/tags/</loc>
+    <lastmod>2026-03-11T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/talk/hallucinations-in-large-language-models-for-indian-languages-analysis-and-evaluation/</loc>
+    <lastmod>2026-02-10T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/talk/large-language-models-through-the-lens-of-computational-linguistics-and-structured-knowledge/</loc>
+    <lastmod>2026-02-05T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/talk/indian-language-processing-challenges-and-opportunities/</loc>
+    <lastmod>2026-02-02T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/tag/keynote/</loc>
+    <lastmod>2026-02-02T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/talk/indian-language-processing-challenges-and-opportunities/</loc>
+    <lastmod>2026-01-29T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
     <loc>/publication/bhasha2025sharedtask/</loc>
     <lastmod>2025-12-23T00:00:01+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -34,10 +70,6 @@
     <lastmod>2025-12-23T00:00:01+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>/tags/</loc>
-    <lastmod>2025-12-23T00:00:01+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
     <loc>/tag/word-grouping/</loc>
     <lastmod>2025-12-23T00:00:01+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -60,6 +92,22 @@
   </url><url>
     <loc>/publication-type/paper-conference/</loc>
     <lastmod>2025-12-23T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/talk/python-as-a-scripting-language-and-python-integration-with-other-technologies/</loc>
+    <lastmod>2025-11-30T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/tag/tutorial/</loc>
+    <lastmod>2025-11-30T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/talk/agentic-graph-mining-with-ollama-and-neo4j/</loc>
+    <lastmod>2025-11-15T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/talk/evaluation-of-llms-for-low-resource-nlp-and-knowledge-graphs/</loc>
+    <lastmod>2025-08-22T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>/publication/acl2025/</loc>
@@ -92,6 +140,18 @@
   </url><url>
     <loc>/tag/property-graphs/</loc>
     <lastmod>2025-06-27T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/talk/are-llms-ready-for-sanskrit-and-knowledge-graphs/</loc>
+    <lastmod>2025-06-05T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/talk/knowledge-graphs-to-large-language-models/</loc>
+    <lastmod>2025-05-28T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/talk/hands-on-with-language-models/</loc>
+    <lastmod>2025-05-08T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>/publication/paclic2024/</loc>
@@ -132,6 +192,10 @@
   </url><url>
     <loc>/tag/translation/</loc>
     <lastmod>2024-10-17T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/talk/sanskrit-computational-linguistics-tools-annotation-and-knowledge-graphs/</loc>
+    <lastmod>2024-02-19T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>/publication/nlposs2023/</loc>
@@ -254,68 +318,8 @@
     <lastmod>2022-10-12T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>/categories/</loc>
-    <lastmod>2022-03-08T16:30:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/category/demo/</loc>
-    <lastmod>2022-03-08T16:30:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/tag/devanagari/</loc>
-    <lastmod>2022-03-08T16:30:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/post/devanagari-transliteration-in-latex/</loc>
-    <lastmod>2022-03-08T16:30:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/tag/latex/</loc>
-    <lastmod>2022-03-08T16:30:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/post/</loc>
-    <lastmod>2022-03-08T16:30:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/category/software/</loc>
-    <lastmod>2022-03-08T16:30:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/tag/transliteration/</loc>
-    <lastmod>2022-03-08T16:30:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
     <loc>/publication/fse2021/</loc>
     <lastmod>2021-08-27T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/tag/academic/</loc>
-    <lastmod>2021-08-09T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/tag/homepage/</loc>
-    <lastmod>2021-08-09T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/tag/hugo/</loc>
-    <lastmod>2021-08-09T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/post/setting-up-a-personal-academic-homepage/</loc>
-    <lastmod>2021-08-09T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/tag/google/</loc>
-    <lastmod>2022-03-03T00:00:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/post/perform-ocr-using-google-drive-api/</loc>
-    <lastmod>2022-03-03T00:00:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/tag/ocr/</loc>
-    <lastmod>2022-03-03T00:00:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>/publication/iscls2019/</loc>
@@ -329,10 +333,13 @@
     <loc>/administrative/</loc>
     <changefreq>weekly</changefreq>
   </url><url>
+    <loc>/categories/</loc>
+    <changefreq>weekly</changefreq>
+  </url><url>
     <loc>/news/</loc>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>/event/</loc>
+    <loc>/post/</loc>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
