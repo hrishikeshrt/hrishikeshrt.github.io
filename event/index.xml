@@ -5,12 +5,27 @@
     <link>/event/</link>
       <atom:link href="/event/index.xml" rel="self" type="application/rss+xml" />
     <description>Invited Talks</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Wed, 11 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Fri, 26 Jun 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>/media/icon_hube9c3e5f7a27217c9c8565129307f591_12218_512x512_fill_lanczos_center_3.png</url>
       <title>Invited Talks</title>
       <link>/event/</link>
     </image>
+    
+    <item>
+      <title>First Summer School on Sanskrit Computational Linguistics</title>
+      <link>/talk/first-summer-school-on-sanskrit-computational-linguistics/</link>
+      <pubDate>Fri, 26 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/first-summer-school-on-sanskrit-computational-linguistics/</guid>
+      <description>&lt;p&gt;Sessions conducted:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;(1) &lt;strong&gt;Hands-on&lt;/strong&gt;: Python for NLP,&lt;/li&gt;
+&lt;li&gt;(2) &lt;strong&gt;Theory&lt;/strong&gt;: Introduction to Sanskrit Computational Linguistics,&lt;/li&gt;
+&lt;li&gt;(3) &lt;strong&gt;Hands-on&lt;/strong&gt;: Sanskrit Meter Identification,&lt;/li&gt;
+&lt;li&gt;(4) &lt;strong&gt;Theory&lt;/strong&gt;: Information Retrieval — Shallow, Dense, and RAG&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
     
     <item>
       <title>Probing Cross-Lingual Generalization in Classical and Indian Languages</title>

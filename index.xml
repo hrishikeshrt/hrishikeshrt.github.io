@@ -13,6 +13,21 @@
     </image>
     
     <item>
+      <title>First Summer School on Sanskrit Computational Linguistics</title>
+      <link>/talk/first-summer-school-on-sanskrit-computational-linguistics/</link>
+      <pubDate>Fri, 26 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/first-summer-school-on-sanskrit-computational-linguistics/</guid>
+      <description>&lt;p&gt;Sessions conducted:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;(1) &lt;strong&gt;Hands-on&lt;/strong&gt;: Python for NLP,&lt;/li&gt;
+&lt;li&gt;(2) &lt;strong&gt;Theory&lt;/strong&gt;: Introduction to Sanskrit Computational Linguistics,&lt;/li&gt;
+&lt;li&gt;(3) &lt;strong&gt;Hands-on&lt;/strong&gt;: Sanskrit Meter Identification,&lt;/li&gt;
+&lt;li&gt;(4) &lt;strong&gt;Theory&lt;/strong&gt;: Information Retrieval — Shallow, Dense, and RAG&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
       <title>Probing Cross-Lingual Generalization in Classical and Indian Languages</title>
       <link>/talk/probing-cross-lingual-generalization-in-classical-and-indian-languages/</link>
       <pubDate>Wed, 11 Mar 2026 00:00:00 +0000</pubDate>
