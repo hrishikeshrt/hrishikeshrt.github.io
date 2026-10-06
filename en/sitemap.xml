@@ -2,16 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>/talk/ayurveda-research-sanskrit-computational-linguistics-and-language-models/</loc>
+    <lastmod>2026-09-28T14:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
     <loc>/tag/invited-talk/</loc>
-    <lastmod>2026-08-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-09-28T14:00:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>/event/</loc>
-    <lastmod>2026-08-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-09-28T14:00:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>/tags/</loc>
-    <lastmod>2026-08-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-09-28T14:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/talk/sanskrit-computational-linguistics-mathematics-meets-language/</loc>
+    <lastmod>2026-09-11T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>/talk/towards-an-inference-layer-for-indian-language-llms/</loc>
@@ -19,7 +27,11 @@
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>/talk/first-summer-school-on-sanskrit-computational-linguistics/</loc>
-    <lastmod>2026-06-26T00:00:00+00:00</lastmod>
+    <lastmod>2026-06-22T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/talk/indian-knowledge-systems-a-discipline-specific-perspective-for-it-and-data-science/</loc>
+    <lastmod>2026-06-11T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>/talk/probing-cross-lingual-generalization-in-classical-and-indian-languages/</loc>

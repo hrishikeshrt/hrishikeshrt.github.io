@@ -5,12 +5,29 @@
     <link>/event/</link>
       <atom:link href="/event/index.xml" rel="self" type="application/rss+xml" />
     <description>Invited Talks</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Mon, 24 Aug 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Mon, 28 Sep 2026 14:00:00 +0530</lastBuildDate>
     <image>
       <url>/media/icon_hube9c3e5f7a27217c9c8565129307f591_12218_512x512_fill_lanczos_center_3.png</url>
       <title>Invited Talks</title>
       <link>/event/</link>
     </image>
+    
+    <item>
+      <title>Ayurveda Research: Sanskrit Computational Linguistics and Language Models</title>
+      <link>/talk/ayurveda-research-sanskrit-computational-linguistics-and-language-models/</link>
+      <pubDate>Mon, 28 Sep 2026 14:00:00 +0530</pubDate>
+      <guid>/talk/ayurveda-research-sanskrit-computational-linguistics-and-language-models/</guid>
+      <description>&lt;p&gt;Session for 1st-year postgraduate scholars and faculty of the Department of Ayurveda Samhita and Siddhanta, SDM College of Ayurveda and Hospital, Hassan, during their academic visit to IIIT Hyderabad.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Sanskrit Computational Linguistics: Mathematics meets Language</title>
+      <link>/talk/sanskrit-computational-linguistics-mathematics-meets-language/</link>
+      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/sanskrit-computational-linguistics-mathematics-meets-language/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Towards an Inference Layer for Indian-Language LLMs</title>
@@ -23,7 +40,7 @@
     <item>
       <title>First Summer School on Sanskrit Computational Linguistics</title>
       <link>/talk/first-summer-school-on-sanskrit-computational-linguistics/</link>
-      <pubDate>Fri, 26 Jun 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 22 Jun 2026 00:00:00 +0000</pubDate>
       <guid>/talk/first-summer-school-on-sanskrit-computational-linguistics/</guid>
       <description>&lt;p&gt;Sessions conducted:&lt;/p&gt;
 &lt;ul&gt;
@@ -33,6 +50,14 @@
 &lt;li&gt;(4) &lt;strong&gt;Theory&lt;/strong&gt;: Information Retrieval — Shallow, Dense, and RAG&lt;/li&gt;
 &lt;/ul&gt;
 </description>
+    </item>
+    
+    <item>
+      <title>Indian Knowledge Systems: A Discipline-Specific Perspective for IT and Data Science</title>
+      <link>/talk/indian-knowledge-systems-a-discipline-specific-perspective-for-it-and-data-science/</link>
+      <pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/indian-knowledge-systems-a-discipline-specific-perspective-for-it-and-data-science/</guid>
+      <description></description>
     </item>
     
     <item>
