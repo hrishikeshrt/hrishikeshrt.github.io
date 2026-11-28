@@ -2,19 +2,63 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>/talk/ayurveda-research-sanskrit-computational-linguistics-and-language-models/</loc>
-    <lastmod>2026-09-28T14:00:00+05:30</lastmod>
+    <loc>/tag/data-augmentation/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>/tag/invited-talk/</loc>
-    <lastmod>2026-09-28T14:00:00+05:30</lastmod>
+    <loc>/tag/indian-languages/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>/event/</loc>
-    <lastmod>2026-09-28T14:00:00+05:30</lastmod>
+    <loc>/publication/bhasha2026/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/publication-type/paper-conference/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/publication_types/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/publication/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/tag/semantic-parsing/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>/tags/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/tag/word-grouping/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/tag/word-order/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/talk/ai-assisted-sanskrit-technical-terminology-early-evidence/</loc>
+    <lastmod>2026-10-30T14:45:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/tag/invited-talk/</loc>
+    <lastmod>2026-10-30T14:45:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/event/</loc>
+    <lastmod>2026-10-30T14:45:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/talk/role-of-indian-linguistic-theories-in-ai/</loc>
+    <lastmod>2026-10-15T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/talk/ayurveda-research-sanskrit-computational-linguistics-and-language-models/</loc>
     <lastmod>2026-09-28T14:00:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
@@ -66,19 +110,7 @@
     <lastmod>2025-12-23T00:00:01+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>/tag/indian-languages/</loc>
-    <lastmod>2025-12-23T00:00:01+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
     <loc>/tag/large-language-models/</loc>
-    <lastmod>2025-12-23T00:00:01+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/publication_types/</loc>
-    <lastmod>2025-12-23T00:00:01+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/publication/</loc>
     <lastmod>2025-12-23T00:00:01+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
@@ -87,10 +119,6 @@
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>/tag/shared-task/</loc>
-    <lastmod>2025-12-23T00:00:01+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/tag/word-grouping/</loc>
     <lastmod>2025-12-23T00:00:01+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
@@ -107,10 +135,6 @@
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>/tag/hallucination/</loc>
-    <lastmod>2025-12-23T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/publication-type/paper-conference/</loc>
     <lastmod>2025-12-23T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>

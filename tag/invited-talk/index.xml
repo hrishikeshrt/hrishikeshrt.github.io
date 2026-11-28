@@ -5,12 +5,31 @@
     <link>/tag/invited-talk/</link>
       <atom:link href="/tag/invited-talk/index.xml" rel="self" type="application/rss+xml" />
     <description>invited talk</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Mon, 28 Sep 2026 14:00:00 +0530</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Fri, 30 Oct 2026 14:45:00 +0530</lastBuildDate>
     <image>
       <url>/media/icon_hube9c3e5f7a27217c9c8565129307f591_12218_512x512_fill_lanczos_center_3.png</url>
       <title>invited talk</title>
       <link>/tag/invited-talk/</link>
     </image>
+    
+    <item>
+      <title>AI-Assisted Sanskrit Technical Terminology: Early Evidence</title>
+      <link>/talk/ai-assisted-sanskrit-technical-terminology-early-evidence/</link>
+      <pubDate>Fri, 30 Oct 2026 14:45:00 +0530</pubDate>
+      <guid>/talk/ai-assisted-sanskrit-technical-terminology-early-evidence/</guid>
+      <description>&lt;p&gt;Sanskrit has a long tradition of forming new words with transparent morphology (&lt;em&gt;yoga&lt;/em&gt;): a well-formed word carries its own explanation. Modern technical writing in Sanskrit, however, often falls back on borrowed English words or on coinages that are inconsistent and cannot be traced. This talk discusses a proposal for an expert-guided, AI-assisted workflow for coining Sanskrit technical terms, consisting of a lexical and morphological knowledge graph, candidate generation under Pāṇinian constraints, expert review with recorded rationale, and a versioned public glossary.&lt;/p&gt;
+&lt;p&gt;A pilot experiment tests the central premise: three models propose terms for 289 concepts from 11 subject areas under eight conditions, crossing a Nirukta-informed naming procedure, retrieved Dhātupāṭha roots, and retrieved Nirukta passages. Interim ratings are humbling. More than half are &amp;ldquo;poor&amp;rdquo; or &amp;ldquo;very poor&amp;rdquo;, and root retrieval based on word overlap makes the terms worse. Generating Sanskrit-looking words is easy; judging whether a word is right is not. The talk therefore argues for rebuilding the proposal around evaluation: expert review first, sense-aware retrieval, and verified rather than claimed grammar.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Role of Indian Linguistic Theories in AI</title>
+      <link>/talk/role-of-indian-linguistic-theories-in-ai/</link>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/role-of-indian-linguistic-theories-in-ai/</guid>
+      <description>&lt;p&gt;Talk at the BharatGen Consortium Workshop (14–15 October 2026), held at IIT Bombay to mark two years of BharatGen.&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>Ayurveda Research: Sanskrit Computational Linguistics and Language Models</title>
