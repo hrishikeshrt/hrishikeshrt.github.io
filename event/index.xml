@@ -1,8 +1,179 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Invited Talks | Hrishikesh Terdalkar</title><link>/event/</link><atom:link href="/event/index.xml" rel="self" type="application/rss+xml"/><description>Invited Talks</description><generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Fri, 30 Oct 2026 14:45:00 +0530</lastBuildDate><image><url>/media/icon_hube9c3e5f7a27217c9c8565129307f591_12218_512x512_fill_lanczos_center_3.png</url><title>Invited Talks</title><link>/event/</link></image><item><title>AI-Assisted Sanskrit Technical Terminology: Early Evidence</title><link>/talk/ai-assisted-sanskrit-technical-terminology-early-evidence/</link><pubDate>Fri, 30 Oct 2026 14:45:00 +0530</pubDate><guid>/talk/ai-assisted-sanskrit-technical-terminology-early-evidence/</guid><description>&lt;p>Sanskrit has a long tradition of forming new words with transparent morphology (&lt;em>yoga&lt;/em>): a well-formed word carries its own explanation. Modern technical writing in Sanskrit, however, often falls back on borrowed English words or on coinages that are inconsistent and cannot be traced. This talk discusses a proposal for an expert-guided, AI-assisted workflow for coining Sanskrit technical terms, consisting of a lexical and morphological knowledge graph, candidate generation under Pāṇinian constraints, expert review with recorded rationale, and a versioned public glossary.&lt;/p>
-&lt;p>A pilot experiment tests the central premise: three models propose terms for 289 concepts from 11 subject areas under eight conditions, crossing a Nirukta-informed naming procedure, retrieved Dhātupāṭha roots, and retrieved Nirukta passages. Interim ratings are humbling. More than half are &amp;ldquo;poor&amp;rdquo; or &amp;ldquo;very poor&amp;rdquo;, and root retrieval based on word overlap makes the terms worse. Generating Sanskrit-looking words is easy; judging whether a word is right is not. The talk therefore argues for rebuilding the proposal around evaluation: expert review first, sense-aware retrieval, and verified rather than claimed grammar.&lt;/p></description></item><item><title>Role of Indian Linguistic Theories in AI</title><link>/talk/role-of-indian-linguistic-theories-in-ai/</link><pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate><guid>/talk/role-of-indian-linguistic-theories-in-ai/</guid><description>&lt;p>Talk at the BharatGen Consortium Workshop (14–15 October 2026), held at IIT Bombay to mark two years of BharatGen.&lt;/p></description></item><item><title>Ayurveda Research: Sanskrit Computational Linguistics and Language Models</title><link>/talk/ayurveda-research-sanskrit-computational-linguistics-and-language-models/</link><pubDate>Mon, 28 Sep 2026 14:00:00 +0530</pubDate><guid>/talk/ayurveda-research-sanskrit-computational-linguistics-and-language-models/</guid><description>&lt;p>Session for 1st-year postgraduate scholars and faculty of the Department of Ayurveda Samhita and Siddhanta, SDM College of Ayurveda and Hospital, Hassan, during their academic visit to IIIT Hyderabad.&lt;/p></description></item><item><title>Sanskrit Computational Linguistics: Mathematics meets Language</title><link>/talk/sanskrit-computational-linguistics-mathematics-meets-language/</link><pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate><guid>/talk/sanskrit-computational-linguistics-mathematics-meets-language/</guid><description/></item><item><title>Towards an Inference Layer for Indian-Language LLMs</title><link>/talk/towards-an-inference-layer-for-indian-language-llms/</link><pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate><guid>/talk/towards-an-inference-layer-for-indian-language-llms/</guid><description/></item><item><title>First Summer School on Sanskrit Computational Linguistics</title><link>/talk/first-summer-school-on-sanskrit-computational-linguistics/</link><pubDate>Mon, 22 Jun 2026 00:00:00 +0000</pubDate><guid>/talk/first-summer-school-on-sanskrit-computational-linguistics/</guid><description>&lt;p>Sessions conducted:&lt;/p>
-&lt;ul>
-&lt;li>(1) &lt;strong>Hands-on&lt;/strong>: Python for NLP,&lt;/li>
-&lt;li>(2) &lt;strong>Theory&lt;/strong>: Introduction to Sanskrit Computational Linguistics,&lt;/li>
-&lt;li>(3) &lt;strong>Hands-on&lt;/strong>: Sanskrit Meter Identification,&lt;/li>
-&lt;li>(4) &lt;strong>Theory&lt;/strong>: Information Retrieval — Shallow, Dense, and RAG&lt;/li>
-&lt;/ul></description></item><item><title>Indian Knowledge Systems: A Discipline-Specific Perspective for IT and Data Science</title><link>/talk/indian-knowledge-systems-a-discipline-specific-perspective-for-it-and-data-science/</link><pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate><guid>/talk/indian-knowledge-systems-a-discipline-specific-perspective-for-it-and-data-science/</guid><description/></item><item><title>Probing Cross-Lingual Generalization in Classical and Indian Languages</title><link>/talk/probing-cross-lingual-generalization-in-classical-and-indian-languages/</link><pubDate>Wed, 11 Mar 2026 00:00:00 +0000</pubDate><guid>/talk/probing-cross-lingual-generalization-in-classical-and-indian-languages/</guid><description/></item><item><title>Hallucinations in Large Language Models for Indian Languages: Analysis and Evaluation</title><link>/talk/hallucinations-in-large-language-models-for-indian-languages-analysis-and-evaluation/</link><pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate><guid>/talk/hallucinations-in-large-language-models-for-indian-languages-analysis-and-evaluation/</guid><description/></item><item><title>Large Language Models through the Lens of Computational Linguistics and Structured Knowledge</title><link>/talk/large-language-models-through-the-lens-of-computational-linguistics-and-structured-knowledge/</link><pubDate>Thu, 05 Feb 2026 00:00:00 +0000</pubDate><guid>/talk/large-language-models-through-the-lens-of-computational-linguistics-and-structured-knowledge/</guid><description/></item><item><title>Indian Language Processing: Challenges and Opportunities</title><link>/talk/indian-language-processing-challenges-and-opportunities/</link><pubDate>Mon, 02 Feb 2026 00:00:00 +0000</pubDate><guid>/talk/indian-language-processing-challenges-and-opportunities/</guid><description/></item><item><title>Indian Language Processing: Challenges and Opportunities</title><link>/talk/indian-language-processing-challenges-and-opportunities/</link><pubDate>Thu, 29 Jan 2026 00:00:00 +0000</pubDate><guid>/talk/indian-language-processing-challenges-and-opportunities/</guid><description/></item><item><title>Python as a Scripting Language and Python Integration with Other Technologies</title><link>/talk/python-as-a-scripting-language-and-python-integration-with-other-technologies/</link><pubDate>Sun, 30 Nov 2025 00:00:00 +0000</pubDate><guid>/talk/python-as-a-scripting-language-and-python-integration-with-other-technologies/</guid><description/></item><item><title>Agentic Graph Mining with Ollama and Neo4j</title><link>/talk/agentic-graph-mining-with-ollama-and-neo4j/</link><pubDate>Sat, 15 Nov 2025 00:00:00 +0000</pubDate><guid>/talk/agentic-graph-mining-with-ollama-and-neo4j/</guid><description/></item><item><title>Evaluation of LLMs for Low-Resource NLP and Knowledge Graphs</title><link>/talk/evaluation-of-llms-for-low-resource-nlp-and-knowledge-graphs/</link><pubDate>Fri, 22 Aug 2025 00:00:00 +0000</pubDate><guid>/talk/evaluation-of-llms-for-low-resource-nlp-and-knowledge-graphs/</guid><description/></item><item><title>Are LLMs Ready for Sanskrit and Knowledge Graphs?</title><link>/talk/are-llms-ready-for-sanskrit-and-knowledge-graphs/</link><pubDate>Thu, 05 Jun 2025 00:00:00 +0000</pubDate><guid>/talk/are-llms-ready-for-sanskrit-and-knowledge-graphs/</guid><description/></item><item><title>Knowledge Graphs to Large Language Models</title><link>/talk/knowledge-graphs-to-large-language-models/</link><pubDate>Wed, 28 May 2025 00:00:00 +0000</pubDate><guid>/talk/knowledge-graphs-to-large-language-models/</guid><description/></item><item><title>Hands-on with Language Models</title><link>/talk/hands-on-with-language-models/</link><pubDate>Thu, 08 May 2025 00:00:00 +0000</pubDate><guid>/talk/hands-on-with-language-models/</guid><description/></item><item><title>Sanskrit Computational Linguistics: Tools, Annotation and Knowledge Graphs</title><link>/talk/sanskrit-computational-linguistics-tools-annotation-and-knowledge-graphs/</link><pubDate>Mon, 19 Feb 2024 00:00:00 +0000</pubDate><guid>/talk/sanskrit-computational-linguistics-tools-annotation-and-knowledge-graphs/</guid><description/></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Invited Talks | Hrishikesh Terdalkar</title>
+    <link>/event/</link>
+      <atom:link href="/event/index.xml" rel="self" type="application/rss+xml" />
+    <description>Invited Talks</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Fri, 30 Oct 2026 14:45:00 +0530</lastBuildDate>
+    <image>
+      <url>/media/icon_hube9c3e5f7a27217c9c8565129307f591_12218_512x512_fill_lanczos_center_3.png</url>
+      <title>Invited Talks</title>
+      <link>/event/</link>
+    </image>
+    
+    <item>
+      <title>AI-Assisted Sanskrit Technical Terminology: Early Evidence</title>
+      <link>/talk/ai-assisted-sanskrit-technical-terminology-early-evidence/</link>
+      <pubDate>Fri, 30 Oct 2026 14:45:00 +0530</pubDate>
+      <guid>/talk/ai-assisted-sanskrit-technical-terminology-early-evidence/</guid>
+      <description>&lt;p&gt;Sanskrit has a long tradition of forming new words with transparent morphology (&lt;em&gt;yoga&lt;/em&gt;): a well-formed word carries its own explanation. Modern technical writing in Sanskrit, however, often falls back on borrowed English words or on coinages that are inconsistent and cannot be traced. This talk discusses a proposal for an expert-guided, AI-assisted workflow for coining Sanskrit technical terms, consisting of a lexical and morphological knowledge graph, candidate generation under Pāṇinian constraints, expert review with recorded rationale, and a versioned public glossary.&lt;/p&gt;
+&lt;p&gt;A pilot experiment tests the central premise: three models propose terms for 289 concepts from 11 subject areas under eight conditions, crossing a Nirukta-informed naming procedure, retrieved Dhātupāṭha roots, and retrieved Nirukta passages. Interim ratings are humbling. More than half are &amp;ldquo;poor&amp;rdquo; or &amp;ldquo;very poor&amp;rdquo;, and root retrieval based on word overlap makes the terms worse. Generating Sanskrit-looking words is easy; judging whether a word is right is not. The talk therefore argues for rebuilding the proposal around evaluation: expert review first, sense-aware retrieval, and verified rather than claimed grammar.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Role of Indian Linguistic Theories in AI</title>
+      <link>/talk/role-of-indian-linguistic-theories-in-ai/</link>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/role-of-indian-linguistic-theories-in-ai/</guid>
+      <description>&lt;p&gt;Talk at the BharatGen Consortium Workshop (14–15 October 2026), held at IIT Bombay to mark two years of BharatGen.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Ayurveda Research: Sanskrit Computational Linguistics and Language Models</title>
+      <link>/talk/ayurveda-research-sanskrit-computational-linguistics-and-language-models/</link>
+      <pubDate>Mon, 28 Sep 2026 14:00:00 +0530</pubDate>
+      <guid>/talk/ayurveda-research-sanskrit-computational-linguistics-and-language-models/</guid>
+      <description>&lt;p&gt;Session for 1st-year postgraduate scholars and faculty of the Department of Ayurveda Samhita and Siddhanta, SDM College of Ayurveda and Hospital, Hassan, during their academic visit to IIIT Hyderabad.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Sanskrit Computational Linguistics: Mathematics meets Language</title>
+      <link>/talk/sanskrit-computational-linguistics-mathematics-meets-language/</link>
+      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/sanskrit-computational-linguistics-mathematics-meets-language/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Towards an Inference Layer for Indian-Language LLMs</title>
+      <link>/talk/towards-an-inference-layer-for-indian-language-llms/</link>
+      <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/towards-an-inference-layer-for-indian-language-llms/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>First Summer School on Sanskrit Computational Linguistics</title>
+      <link>/talk/first-summer-school-on-sanskrit-computational-linguistics/</link>
+      <pubDate>Mon, 22 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/first-summer-school-on-sanskrit-computational-linguistics/</guid>
+      <description>&lt;p&gt;Sessions conducted:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;(1) &lt;strong&gt;Hands-on&lt;/strong&gt;: Python for NLP,&lt;/li&gt;
+&lt;li&gt;(2) &lt;strong&gt;Theory&lt;/strong&gt;: Introduction to Sanskrit Computational Linguistics,&lt;/li&gt;
+&lt;li&gt;(3) &lt;strong&gt;Hands-on&lt;/strong&gt;: Sanskrit Meter Identification,&lt;/li&gt;
+&lt;li&gt;(4) &lt;strong&gt;Theory&lt;/strong&gt;: Information Retrieval — Shallow, Dense, and RAG&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Indian Knowledge Systems: A Discipline-Specific Perspective for IT and Data Science</title>
+      <link>/talk/indian-knowledge-systems-a-discipline-specific-perspective-for-it-and-data-science/</link>
+      <pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/indian-knowledge-systems-a-discipline-specific-perspective-for-it-and-data-science/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Probing Cross-Lingual Generalization in Classical and Indian Languages</title>
+      <link>/talk/probing-cross-lingual-generalization-in-classical-and-indian-languages/</link>
+      <pubDate>Wed, 11 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/probing-cross-lingual-generalization-in-classical-and-indian-languages/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Hallucinations in Large Language Models for Indian Languages: Analysis and Evaluation</title>
+      <link>/talk/hallucinations-in-large-language-models-for-indian-languages-analysis-and-evaluation/</link>
+      <pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/hallucinations-in-large-language-models-for-indian-languages-analysis-and-evaluation/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Large Language Models through the Lens of Computational Linguistics and Structured Knowledge</title>
+      <link>/talk/large-language-models-through-the-lens-of-computational-linguistics-and-structured-knowledge/</link>
+      <pubDate>Thu, 05 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/large-language-models-through-the-lens-of-computational-linguistics-and-structured-knowledge/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Indian Language Processing: Challenges and Opportunities</title>
+      <link>/talk/indian-language-processing-challenges-and-opportunities/</link>
+      <pubDate>Mon, 02 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/indian-language-processing-challenges-and-opportunities/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Indian Language Processing: Challenges and Opportunities</title>
+      <link>/talk/indian-language-processing-challenges-and-opportunities/</link>
+      <pubDate>Thu, 29 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/indian-language-processing-challenges-and-opportunities/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Python as a Scripting Language and Python Integration with Other Technologies</title>
+      <link>/talk/python-as-a-scripting-language-and-python-integration-with-other-technologies/</link>
+      <pubDate>Sun, 30 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>/talk/python-as-a-scripting-language-and-python-integration-with-other-technologies/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Agentic Graph Mining with Ollama and Neo4j</title>
+      <link>/talk/agentic-graph-mining-with-ollama-and-neo4j/</link>
+      <pubDate>Sat, 15 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>/talk/agentic-graph-mining-with-ollama-and-neo4j/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Evaluation of LLMs for Low-Resource NLP and Knowledge Graphs</title>
+      <link>/talk/evaluation-of-llms-for-low-resource-nlp-and-knowledge-graphs/</link>
+      <pubDate>Fri, 22 Aug 2025 00:00:00 +0000</pubDate>
+      <guid>/talk/evaluation-of-llms-for-low-resource-nlp-and-knowledge-graphs/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Are LLMs Ready for Sanskrit and Knowledge Graphs?</title>
+      <link>/talk/are-llms-ready-for-sanskrit-and-knowledge-graphs/</link>
+      <pubDate>Thu, 05 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>/talk/are-llms-ready-for-sanskrit-and-knowledge-graphs/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Knowledge Graphs to Large Language Models</title>
+      <link>/talk/knowledge-graphs-to-large-language-models/</link>
+      <pubDate>Wed, 28 May 2025 00:00:00 +0000</pubDate>
+      <guid>/talk/knowledge-graphs-to-large-language-models/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Hands-on with Language Models</title>
+      <link>/talk/hands-on-with-language-models/</link>
+      <pubDate>Thu, 08 May 2025 00:00:00 +0000</pubDate>
+      <guid>/talk/hands-on-with-language-models/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Sanskrit Computational Linguistics: Tools, Annotation and Knowledge Graphs</title>
+      <link>/talk/sanskrit-computational-linguistics-tools-annotation-and-knowledge-graphs/</link>
+      <pubDate>Mon, 19 Feb 2024 00:00:00 +0000</pubDate>
+      <guid>/talk/sanskrit-computational-linguistics-tools-annotation-and-knowledge-graphs/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>
