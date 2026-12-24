@@ -2,6 +2,66 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>/tag/evaluation/</loc>
+    <lastmod>2027-01-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/publication/iscls2027_terminology/</loc>
+    <lastmod>2027-01-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/tag/information-retrieval/</loc>
+    <lastmod>2027-01-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/tag/large-language-models/</loc>
+    <lastmod>2027-01-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/tag/mahabharata/</loc>
+    <lastmod>2027-01-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/publication/iscls2027_mantra/</loc>
+    <lastmod>2027-01-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/tag/named-entities/</loc>
+    <lastmod>2027-01-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/tag/nirukta/</loc>
+    <lastmod>2027-01-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/publication-type/paper-conference/</loc>
+    <lastmod>2027-01-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/publication_types/</loc>
+    <lastmod>2027-01-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/publication/</loc>
+    <lastmod>2027-01-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/tag/question-answering/</loc>
+    <lastmod>2027-01-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/tag/sanskrit/</loc>
+    <lastmod>2027-01-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/tags/</loc>
+    <lastmod>2027-01-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>/tag/terminology/</loc>
+    <lastmod>2027-01-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
     <loc>/tag/data-augmentation/</loc>
     <lastmod>2026-12-20T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -14,23 +74,7 @@
     <lastmod>2026-12-20T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>/publication-type/paper-conference/</loc>
-    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/publication_types/</loc>
-    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/publication/</loc>
-    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
     <loc>/tag/semantic-parsing/</loc>
-    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/tags/</loc>
     <lastmod>2026-12-20T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
@@ -110,10 +154,6 @@
     <lastmod>2025-12-23T00:00:01+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>/tag/large-language-models/</loc>
-    <lastmod>2025-12-23T00:00:01+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
     <loc>/publication-type/report/</loc>
     <lastmod>2025-12-23T00:00:01+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -166,10 +206,6 @@
     <lastmod>2025-07-27T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>/tag/sanskrit/</loc>
-    <lastmod>2025-07-27T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
     <loc>/tag/zero-shot-generalization/</loc>
     <lastmod>2025-07-27T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -211,10 +247,6 @@
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>/tag/ontology/</loc>
-    <lastmod>2024-12-05T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>/tag/question-answering/</loc>
     <lastmod>2024-12-05T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
